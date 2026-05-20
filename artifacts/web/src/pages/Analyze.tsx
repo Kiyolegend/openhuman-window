@@ -14,7 +14,7 @@ import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Badge } from "@/components/ui/badge";
 import { Skeleton } from "@/components/ui/skeleton";
-import { Network, Plus, ArrowLeft, Trash2, Loader2, ChevronDown, ChevronUp } from "lucide-react";
+import { Network, Plus, ArrowLeft, Trash2, Loader2, ChevronDown, X } from "lucide-react";
 import { format } from "date-fns";
 import { useToast } from "@/hooks/use-toast";
 import { useForm } from "react-hook-form";
@@ -233,7 +233,7 @@ export default function Analyze() {
               <button
                 data-testid={`button-expand-analysis-${analysis.id}`}
                 className="w-full text-left p-4 rounded-lg bg-card border border-border hover:border-primary/30 transition-colors flex items-center justify-between gap-4"
-                onClick={() => setExpandedId(expandedId === analysis.id ? null : analysis.id)}
+                onClick={() => setExpandedId(analysis.id)}
               >
                 <div>
                   <p className="font-mono font-medium text-foreground">{analysis.title}</p>
@@ -249,13 +249,17 @@ export default function Analyze() {
                     </span>
                   </div>
                 </div>
-                {expandedId === analysis.id
-                  ? <ChevronUp className="w-4 h-4 text-muted-foreground flex-shrink-0" />
-                  : <ChevronDown className="w-4 h-4 text-muted-foreground flex-shrink-0" />
-                }
+                <ChevronDown className={`w-4 h-4 text-muted-foreground flex-shrink-0 transition-transform ${expandedId === analysis.id ? "rotate-180" : ""}`} />
               </button>
               {expandedId === analysis.id && (
-                <div className="mt-2">
+                <div className="mt-2 relative">
+                  <button
+                    className="absolute top-3 right-3 z-10 p-1.5 rounded-md text-muted-foreground hover:text-foreground hover:bg-muted transition-colors"
+                    onClick={() => setExpandedId(null)}
+                    aria-label="Close detail"
+                  >
+                    <X className="w-4 h-4" />
+                  </button>
                   <AnalysisDetail id={analysis.id} />
                 </div>
               )}
