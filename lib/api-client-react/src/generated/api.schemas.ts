@@ -229,6 +229,11 @@ export interface Reflection {
   generatedAt: string;
 }
 
+export interface AppStatus {
+  aiEnabled: boolean;
+  version: string;
+}
+
 export interface JournalInsights {
   totalEntries: number;
   /** @nullable */

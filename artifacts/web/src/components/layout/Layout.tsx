@@ -1,7 +1,8 @@
-import { ReactNode } from "react";
+import { useState, ReactNode } from "react";
 import { Link, useLocation } from "wouter";
-import { Brain, MessageSquare, BookOpen, Users, Network, Activity } from "lucide-react";
+import { Brain, MessageSquare, BookOpen, Users, Network, Activity, AlertTriangle, X } from "lucide-react";
 import { cn } from "@/lib/utils";
+import { useGetAppStatus, getGetAppStatusQueryKey } from "@workspace/api-client-react";
 
 interface LayoutProps {
   children: ReactNode;
@@ -9,6 +10,13 @@ interface LayoutProps {
 
 export function Layout({ children }: LayoutProps) {
   const [location] = useLocation();
+  const [bannerDismissed, setBannerDismissed] = useState(false);
+
+  const { data: status } = useGetAppStatus({
+    query: { staleTime: 60_000, queryKey: getGetAppStatusQueryKey() },
+  });
+
+  const showBanner = !bannerDismissed && status !== undefined && !status.aiEnabled;
 
   const navigation = [
     { name: "Dashboard", href: "/", icon: Activity },
@@ -49,10 +57,42 @@ export function Layout({ children }: LayoutProps) {
             );
           })}
         </nav>
+
+        {/* AI status indicator in sidebar footer */}
+        <div className="px-4 py-4 border-t border-sidebar-border">
+          <div className="flex items-center gap-2 px-3 py-2 rounded-md">
+            <div className={cn(
+              "w-2 h-2 rounded-full flex-shrink-0",
+              status?.aiEnabled ? "bg-primary animate-pulse" : "bg-muted-foreground"
+            )} />
+            <span className="text-xs font-mono text-muted-foreground">
+              {status?.aiEnabled ? "AI connected" : "AI offline"}
+            </span>
+          </div>
+        </div>
       </aside>
 
       {/* Main Content */}
       <main className="flex-1 flex flex-col min-w-0 h-screen overflow-hidden">
+        {/* AI missing banner */}
+        {showBanner && (
+          <div className="flex-shrink-0 flex items-center gap-3 px-5 py-3 bg-amber-500/10 border-b border-amber-500/20 text-amber-400">
+            <AlertTriangle className="w-4 h-4 flex-shrink-0" />
+            <p className="text-sm flex-1">
+              <span className="font-medium font-mono">AI features are offline.</span>
+              {" "}Set the{" "}
+              <code className="bg-amber-500/15 px-1.5 py-0.5 rounded text-xs font-mono">OPENAI_API_KEY</code>
+              {" "}environment variable to enable chat, memory embeddings, reflections, and analysis.
+            </p>
+            <button
+              onClick={() => setBannerDismissed(true)}
+              className="p-1 rounded hover:bg-amber-500/15 transition-colors flex-shrink-0"
+              aria-label="Dismiss"
+            >
+              <X className="w-4 h-4" />
+            </button>
+          </div>
+        )}
         <div className="flex-1 overflow-y-auto">
           {children}
         </div>

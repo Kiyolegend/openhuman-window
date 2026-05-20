@@ -7,6 +7,7 @@
  */
 
 export * from './analyzedConversation';
+export * from './appStatus';
 export * from './conversation';
 export * from './conversationAnalysisInput';
 export * from './conversationInput';

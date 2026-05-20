@@ -17,6 +17,15 @@ export const HealthCheckResponse = zod.object({
 
 
 /**
+ * @summary Application status including AI capability flag
+ */
+export const GetAppStatusResponse = zod.object({
+  "aiEnabled": zod.boolean(),
+  "version": zod.string()
+})
+
+
+/**
  * @summary Dashboard summary with activity stats
  */
 export const GetHomeSummaryResponse = zod.object({

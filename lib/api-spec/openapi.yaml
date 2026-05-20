@@ -37,6 +37,19 @@ paths:
               schema:
                 $ref: "#/components/schemas/HealthStatus"
 
+  /status:
+    get:
+      operationId: getAppStatus
+      tags: [health]
+      summary: Application status including AI capability flag
+      responses:
+        "200":
+          description: App status
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/AppStatus"
+
   # ─── DASHBOARD ────────────────────────────────────────────────────────────────
   /home/summary:
     get:
@@ -985,6 +998,15 @@ components:
         generatedAt:
           type: string
           format: date-time
+
+    AppStatus:
+      type: object
+      required: [aiEnabled, version]
+      properties:
+        aiEnabled:
+          type: boolean
+        version:
+          type: string
 
     JournalInsights:
       type: object
