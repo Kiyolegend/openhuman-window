@@ -71,6 +71,7 @@ export default function JournalDetail() {
         setLocation("/journal");
         toast({ title: "Entry deleted" });
       },
+      onError: () => toast({ title: "Failed to delete entry", variant: "destructive" }),
     });
   };
 

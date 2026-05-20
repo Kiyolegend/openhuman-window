@@ -2,6 +2,7 @@ import { useState, useRef, useEffect } from "react";
 import { useParams } from "wouter";
 import { useGetConversation, getGetConversationQueryKey } from "@workspace/api-client-react";
 import { useQueryClient } from "@tanstack/react-query";
+import { useToast } from "@/hooks/use-toast";
 import { Button } from "@/components/ui/button";
 import { Textarea } from "@/components/ui/textarea";
 import { Skeleton } from "@/components/ui/skeleton";
@@ -14,6 +15,7 @@ export default function ChatDetail() {
   const { id } = useParams<{ id: string }>();
   const convId = parseInt(id ?? "0", 10);
   const queryClient = useQueryClient();
+  const { toast } = useToast();
   const [input, setInput] = useState("");
   const [streaming, setStreaming] = useState(false);
   const [streamText, setStreamText] = useState("");
@@ -42,6 +44,10 @@ export default function ChatDetail() {
         body: JSON.stringify({ content }),
       });
 
+      if (!response.ok) {
+        const err = await response.text();
+        throw new Error(err || `Server error ${response.status}`);
+      }
       if (!response.body) throw new Error("No response body");
 
       const reader = response.body.getReader();
@@ -68,6 +74,8 @@ export default function ChatDetail() {
           }
         }
       }
+    } catch (err) {
+      toast({ title: "Failed to send message", description: String(err), variant: "destructive" });
     } finally {
       setStreaming(false);
       setStreamText("");

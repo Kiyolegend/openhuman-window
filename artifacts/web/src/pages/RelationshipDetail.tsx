@@ -72,6 +72,7 @@ export default function RelationshipDetail() {
         setLocation("/relationships");
         toast({ title: "Profile deleted" });
       },
+      onError: () => toast({ title: "Failed to delete profile", variant: "destructive" }),
     });
   };
 
