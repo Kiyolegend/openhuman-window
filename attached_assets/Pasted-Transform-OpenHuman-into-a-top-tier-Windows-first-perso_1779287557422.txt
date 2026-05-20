@@ -1,0 +1,519 @@
+Transform OpenHuman into a top-tier Windows-first personal cognitive AI assistant focused on long-term memory, human understanding, relationship/context analysis, self-reflection, conversation intelligence, journaling, and deep personalized assistance.
+
+DO NOT turn this into a generic autonomous coding-agent platform.
+DO NOT build massive multi-agent orchestration systems.
+DO NOT build heavy DevOps/cloud infrastructure.
+
+The goal is:
+“A deeply personalized AI companion and cognitive analysis system.”
+
+The system should feel like:
+- a persistent second brain
+- a reflective assistant
+- a relationship/context analyzer
+- a long-term memory system
+- a personal insight engine
+- a communication intelligence assistant
+
+========================================
+PRIMARY PRODUCT VISION
+========================================
+
+OpenHuman should become:
+
+- deeply contextual
+- memory-driven
+- psychologically aware
+- conversation-aware
+- timeline-aware
+- relationship-aware
+- emotionally intelligent
+- visually elegant
+- highly personal
+
+The system should help users:
+- understand themselves
+- understand other people
+- analyze interactions
+- reflect on behavior patterns
+- review conversations
+- organize thoughts
+- track emotional/cognitive trends
+- maintain long-term continuity
+
+========================================
+CORE PRODUCT AREAS
+========================================
+
+1. Persistent Semantic Memory
+2. Relationship + Personality Analysis
+3. Conversation Intelligence
+4. Self-Reflection + Journaling
+5. Human Context Graph
+6. Timeline + Behavioral Drift Analysis
+7. Trading/Psychology Reflection Mode
+8. Beautiful Desktop-Style Workspace UI
+9. Windows-Optimized Local AI Experience
+
+========================================
+PHASE 1 — REAL MEMORY SYSTEM
+========================================
+
+Replace the current basic memory chunk system with a real semantic memory architecture.
+
+Implement:
+
+1. Embeddings Pipeline
+- Automatic embeddings generation
+- OpenAI-compatible embeddings support
+- Works with OpenAI, Ollama, OpenRouter, local models
+
+2. PostgreSQL + pgvector
+Store:
+- vector embeddings
+- importance score
+- recency score
+- emotional tags
+- topic tags
+- relationship tags
+- project links
+- conversation references
+- confidence metadata
+
+3. Hybrid Retrieval Engine
+Use:
+- semantic similarity
+- keyword search
+- recency weighting
+- importance weighting
+- emotional/contextual relevance
+
+4. Memory Compression
+Automatically summarize:
+- old chats
+- journals
+- conversations
+- uploaded analysis sessions
+
+5. Memory Types
+Support:
+- episodic memory
+- semantic memory
+- relationship memory
+- self-reflection memory
+- project memory
+- behavioral memory
+- emotional trend memory
+
+========================================
+PHASE 2 — RELATIONSHIP + HUMAN ANALYSIS
+========================================
+
+Create a complete human understanding system.
+
+Add “Relationship Spaces”.
+
+Each relationship/person profile should support:
+- notes
+- conversations
+- uploaded chats
+- timeline
+- interaction history
+- behavioral observations
+- emotional patterns
+- communication tendencies
+- recurring topics
+- AI-generated insights
+
+IMPORTANT:
+Never present analysis as objective truth.
+Frame outputs as:
+- possible interpretations
+- likely tendencies
+- potential communication patterns
+- behavioral observations
+
+Never claim:
+- mind reading
+- certainty
+- psychological diagnosis
+
+========================================
+PHASE 3 — CONVERSATION ANALYSIS ENGINE
+========================================
+
+Allow users to upload or paste:
+- chats
+- arguments
+- Discord logs
+- WhatsApp conversations
+- emails
+- workplace discussions
+- relationship conversations
+
+Analyze:
+- tone shifts
+- emotional changes
+- defensiveness
+- uncertainty
+- confidence
+- communication mismatch
+- conflict escalation
+- manipulation indicators
+- attraction indicators
+- avoidance patterns
+- conversational dominance
+- emotional reciprocity
+
+Generate:
+- summaries
+- timelines
+- emotional progression graphs
+- communication insights
+- suggested interpretations
+- suggested follow-up questions
+
+========================================
+PHASE 4 — SELF-REFLECTION SYSTEM
+========================================
+
+Build a personal cognitive reflection engine.
+
+Features:
+- journaling
+- emotional tracking
+- recurring thought patterns
+- habit analysis
+- behavioral trends
+- stress pattern analysis
+- communication style analysis
+- productivity trend analysis
+- personal insight generation
+
+The system should identify:
+- recurring emotional loops
+- recurring cognitive distortions
+- repeated conflict patterns
+- self-sabotaging behaviors
+- progress trends
+- mindset shifts
+
+Again:
+Frame everything probabilistically and reflectively.
+
+========================================
+PHASE 5 — TRADING / PERFORMANCE REFLECTION MODE
+========================================
+
+Create a specialized “Trading Reflection Workspace”.
+
+User can upload:
+- trading charts
+- screenshots
+- annotated trades
+- trading journals
+- emotional notes
+- market reasoning
+- setups
+- entries/exits
+
+The AI should analyze:
+- emotional state
+- impulsiveness
+- discipline consistency
+- risk management behavior
+- recurring mistakes
+- psychological patterns
+- overtrading tendencies
+- revenge trading tendencies
+- confidence bias
+- hesitation patterns
+
+Support:
+- cold review mode
+- emotional review mode
+- performance trend analysis
+- pre-trade/post-trade reflection
+- confidence scoring
+- structured review templates
+
+The system should act like:
+- a reflective trading psychologist
+- a discipline coach
+- a performance analysis assistant
+
+NOT:
+- a guaranteed prediction system
+- financial advisor
+- “perfect trade detector”
+
+========================================
+PHASE 6 — HUMAN CONTEXT GRAPH
+========================================
+
+Build a visual relationship/context graph.
+
+Nodes:
+- people
+- projects
+- memories
+- emotions
+- conflicts
+- conversations
+- goals
+- ideas
+- journals
+- trading sessions
+
+Edges:
+- emotional links
+- recurring topics
+- conflict relationships
+- influence relationships
+- time-based connections
+
+Features:
+- interactive graph
+- zoom/pan
+- memory clusters
+- emotional heatmaps
+- timeline overlays
+
+========================================
+PHASE 7 — TIMELINE SYSTEM
+========================================
+
+Create unified timelines for:
+- relationships
+- conversations
+- projects
+- emotional trends
+- trading performance
+- behavior changes
+
+The AI should detect:
+- behavioral drift
+- emotional drift
+- communication changes
+- increasing/decreasing conflict
+- confidence changes
+- productivity changes
+
+========================================
+PHASE 8 — WORKSPACE / DESK SYSTEM
+========================================
+
+Create desktop-style “Desks”.
+
+Examples:
+- Personal Desk
+- Relationship Desk
+- Trading Desk
+- Reflection Desk
+- Work Desk
+- Research Desk
+
+Each desk should have:
+- widgets
+- memory feeds
+- pinned insights
+- timelines
+- conversations
+- graphs
+- AI summaries
+- quick journals
+- context panels
+
+The app should feel like:
+- a futuristic personal operating system
+- a cognitive workspace
+- a second-brain dashboard
+
+========================================
+PHASE 9 — UI / UX OVERHAUL
+========================================
+
+Replace all placeholder red theme variables.
+
+Build:
+- premium dark theme
+- optional light theme
+- glassmorphism elements
+- smooth animations
+- modern desktop-like layouts
+- intelligent panels
+- floating workspaces
+- timeline visualizations
+- memory maps
+- emotional trend charts
+
+The UI should feel:
+- cinematic
+- premium
+- intelligent
+- calm
+- futuristic
+- deeply interactive
+
+Use:
+- React 19
+- Tailwind CSS 4
+- shadcn/ui
+- Framer Motion
+- Recharts or Visx for graphs
+- React Flow for relationship graphs
+
+========================================
+PHASE 10 — WINDOWS-FIRST EXPERIENCE
+========================================
+
+This project is Windows-first.
+
+Optimize ONLY for Windows local deployment.
+
+Requirements:
+- Windows setup scripts
+- Windows service compatibility
+- PowerShell tooling
+- automatic environment setup
+- local Ollama support
+- one-click startup
+- desktop-app feel
+- local-first architecture
+
+Improve:
+windows/setup.bat
+windows/start.bat
+
+Add:
+- health checks
+- dependency verification
+- local AI model detection
+- PostgreSQL checks
+- automatic pgvector setup
+
+DO NOT prioritize Linux deployment.
+
+========================================
+PHASE 11 — OPTIONAL LOCAL AI MODES
+========================================
+
+Support local AI usage via Ollama.
+
+Add optional local models for:
+- embeddings
+- journaling
+- reflections
+- summaries
+- lightweight conversation analysis
+
+Allow hybrid routing:
+- local models for private analysis
+- cloud models for advanced reasoning
+
+========================================
+PHASE 12 — ADVANCED ANALYSIS FEATURES
+========================================
+
+Add:
+- emotional trend graphs
+- confidence trend analysis
+- behavioral pattern clustering
+- recurring theme extraction
+- personality trait estimation
+- communication compatibility analysis
+- reflection reports
+- AI-generated long-term summaries
+
+========================================
+PHASE 13 — SAFETY + ETHICS
+========================================
+
+Very important.
+
+The system must:
+- avoid certainty claims
+- avoid pretending to know thoughts
+- avoid diagnosis language
+- avoid manipulative advice
+- avoid dependency framing
+
+Outputs should be:
+- reflective
+- analytical
+- nuanced
+- probabilistic
+- psychologically careful
+
+Add:
+- transparency notes
+- confidence indicators
+- uncertainty indicators
+
+========================================
+PHASE 14 — DATABASE EXPANSION
+========================================
+
+Add tables for:
+- relationships
+- personality_profiles
+- emotional_events
+- journals
+- reflections
+- trend_snapshots
+- uploaded_conversations
+- uploaded_trade_reviews
+- graph_connections
+- desks
+- desk_widgets
+- memory_embeddings
+- behavior_patterns
+
+========================================
+PHASE 15 — FINAL PRODUCT FEEL
+========================================
+
+The final product should feel like:
+
+- a second brain
+- a reflective intelligence system
+- a memory OS
+- a personal context engine
+- a relationship insight platform
+- a human understanding workspace
+
+NOT:
+- a generic chatbot
+- a chaotic agent framework
+- a coding automation clone
+
+========================================
+TECHNICAL REQUIREMENTS
+========================================
+
+Keep:
+- TypeScript strict mode
+- pnpm monorepo
+- Express backend
+- React frontend
+- PostgreSQL
+- Drizzle ORM
+- provider abstraction layer
+
+Add:
+- pgvector
+- semantic retrieval
+- structured memory pipelines
+- graph visualization systems
+
+Maintain:
+- test coverage
+- clean architecture
+- modular design
+- Windows compatibility
+
+========================================
+FINAL GOAL
+========================================
+
+Create a premium Windows-first personal cognitive AI platform that deeply understands long-term human context, relationships, communication, reflection, emotional trends, and personal growth through semantic memory, intelligent analysis, and elegant workspace design.
